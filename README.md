@@ -1,5 +1,7 @@
 # vue-live-number-format
 
+[![npm](https://img.shields.io/npm/v/vue-live-number-format)](https://www.npmjs.com/package/vue-live-number-format)
+
 Vue 3 component for live as-you-type number & currency formatting. Wraps [liveNumberFormat.js](https://github.com/abhinavxd/liveNumberFormat.js).
 
 All formatting behavior (cursor handling, undo/redo with Ctrl+Z / Ctrl+Y, format styles) comes from that library - only the usage changes: instead of attaching `new LiveNumberFormat(input, ...)` to an input yourself, you drop in a component and bind with `v-model`.
